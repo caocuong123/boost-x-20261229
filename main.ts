@@ -1,4 +1,4 @@
-// Boost X Daily entry for boost-x-daily-20261229-2000.
+// Boost X Daily entry (2026-12-29 period) — reads the bundled post list and writes it out.
 // Reads the post list bundled beside this file and emits a plain-text
 // summary into the caller-provided output directory. The repository
 // itself is treated as read-only: nothing is ever written next to
